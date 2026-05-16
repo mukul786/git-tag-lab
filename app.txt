@@ -1,1 +1,2 @@
 version 1 application
+version 2 application
